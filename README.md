@@ -139,20 +139,20 @@ The table below shows the aggregated browser market share from the current datas
 
 | Browser | Market Share |
 |---------|-------------|
-| Chrome for Android | 57.15% |
-| Chrome (Desktop) | 20.29% |
-| iOS Safari | 11.19% |
-| Edge | 3.90% |
-| Safari (Desktop) | 1.92% |
-| Firefox | 1.62% |
-| Samsung Internet | 1.47% |
-| Opera Mobile | 0.97% |
-| Opera | 0.52% |
-| UC Browser | 0.52% |
+| Chrome for Android | 58.34% |
+| Chrome (Desktop) | 19.72% |
+| iOS Safari | 10.88% |
+| Edge | 3.79% |
+| Safari (Desktop) | 1.87% |
+| Firefox | 1.57% |
+| Samsung Internet | 1.42% |
+| Opera Mobile | 0.94% |
+| Opera | 0.50% |
+| UC Browser | 0.50% |
 | Firefox for Android | 0.32% |
 | IE | 0.15% |
 
-*Last updated: 11-12-2026*
+*Last updated: 21-12-2026*
 
 ## License
 
